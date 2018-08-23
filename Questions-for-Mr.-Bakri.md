@@ -9,7 +9,8 @@ here are the questions I'm interested in with regard to mangroves and wetlands.
 5) Where in Malaysia do you see conflicts with regards to the protection of mangroves and wetlands on the one hand and development projects on the other hand? Could you give an example illustrating such conflicts?
 6) What kind of activities are you currently carrying out to protect wetlands and mangroves?
 7) Are there any upcoming activities I could attend? If yes, please specify them. 
-8) Do you have suggestions for further contacts related to sand mining, land reclamation and conservation issues in Malaysia?
+8) Would it be possible to conduct a personal interview with you? If yes, please let me know when you would be available.
+9) Do you have suggestions for further contacts related to sand mining, land reclamation and conservation issues in Malaysia?
 
 Thank you very much in advance.
 
