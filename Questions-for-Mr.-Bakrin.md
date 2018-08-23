@@ -1,4 +1,4 @@
-Dear Mr. Bakri,
+Dear Mr. Bakrin,
 
 here are the questions I'm interested in with regard to mangroves and wetlands. 
 
@@ -21,4 +21,6 @@ Kind regards
 Monika Arnez 
 
 
+P.S.: For a reference, please see 
+https://www.aai.uni-hamburg.de/soa/personen/arnez/medien/arnez-vita.pdf
 
